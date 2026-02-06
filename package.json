@@ -1,0 +1,23 @@
+{
+  "name": "titan-gel-kenya",
+  "version": "1.0.0",
+  "description": "Titan Gel Kenya - Official Sales Website",
+  "main": "index.html",
+  "scripts": {
+    "build": "mkdir -p public && cp -r *.html css js images public/ 2>/dev/null || true",
+    "dev": "python3 -m http.server 3000",
+    "start": "npm run build && npx serve public"
+  },
+  "keywords": [
+    "titan-gel",
+    "kenya",
+    "ecommerce",
+    "mpesa"
+  ],
+  "author": "Titan Gel Kenya",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "public"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/public/$1"
+    }
+  ],
+  "buildCommand": "mkdir -p public && cp -r *.html css js images public/ || true",
+  "outputDirectory": "public",
+  "github": {
+    "silent": true
+  },
+  "env": {
+    "NODE_ENV": "production"
+  }
+}

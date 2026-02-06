@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Customer Results | Titan Gel Kenya - Real Transformations</title>
+    <meta name="description" content="See real customer results from Titan Gel users in Kenya. Actual transformation photos and testimonials.">
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Results Page Specific Styles */
+        .results-hero {
+            padding: 140px 2rem 60px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .results-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .highlight {
+            color: #d4af37;
+        }
+        
+        /* Image Slider Section */
+        .slider-section {
+            padding: 80px 2rem;
+            background: #f5f5f7;
+        }
+        
+        .slider-container {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .slider-wrapper {
+            position: relative;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .slider-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .slider-image.active {
+            opacity: 1;
+        }
+        
+        .slider-nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .slider-btn {
+            background: #1a1a2e;
+            color: white;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .slider-btn:hover {
+            background: #d4af37;
+            transform: scale(1.1);
+        }
+        
+        .slider-dots {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ddd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .slider-dot.active {
+            background: #d4af37;
+            transform: scale(1.2);
+        }
+        
+        /* User Profiles Section - 8 PROFILES */
+        .profiles-section {
+            padding: 80px 2rem;
+        }
+        
+        .profiles-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .profile-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .profile-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .profile-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        
+        .profile-info {
+            padding: 25px;
+        }
+        
+        .profile-name {
+            font-size: 1.3rem;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+        }
+        
+        .profile-location {
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .profile-results {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+        
+        .result-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        
+        .result-label {
+            color: #666;
+        }
+        
+        .result-value {
+            color: #1a1a2e;
+            font-weight: 600;
+        }
+        
+        .profile-rating {
+            color: #d4af37;
+            margin: 15px 0;
+        }
+        
+        .profile-testimonial {
+            color: #555;
+            font-style: italic;
+            line-height: 1.6;
+            border-left: 3px solid #d4af37;
+            padding-left: 15px;
+            margin-top: 15px;
+        }
+        
+        /* Stats Section */
+        .stats-section {
+            padding: 80px 2rem;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            max-width: 1200px;
+            margin: 50px auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* How to Submit Section */
+        .submit-section {
+            padding: 80px 2rem;
+            text-align: center;
+        }
+        
+        .submit-box {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .whatsapp-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .results-hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .slider-wrapper {
+                height: 400px;
+            }
+            
+            .profiles-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/254736938807?text=Hi!%20I%20want%20to%20share%20my%20Titan%20Gel%20results" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Share Your Results</span>
+    </a>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-flask"></i>
+                <span>Titan<span class="logo-highlight">Gel</span>KE</span>
+            </a>
+            <div class="nav-menu">
+                <a href="../index.html">Home</a>
+                <a href="product.html">Product</a>
+                <a href="results.html" class="active">Results</a>
+                <a href="how-to-order.html">How to Order</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="results-hero">
+        <div class="container">
+            <h1>Real Customer <span class="highlight">Results</span></h1>
+            <p class="hero-subtitle">See actual transformations from Titan Gel users across Kenya</p>
+        </div>
+    </section>
+
+    <!-- Image Slider - Shows ALL images from directory -->
+    <section class="slider-section">
+        <div class="container">
+            <h2 class="section-title">Customer <span class="highlight">Transformations</span></h2>
+            <p class="subtitle" style="text-align: center; margin-bottom: 40px;">Scroll through all customer results</p>
+            
+            <div class="slider-container">
+                <div class="slider-wrapper" id="imageSlider">
+                    <!-- Images loaded dynamically -->
+                    <img src="../images/results/customer1_after.jpg" alt="Customer Results 1" class="slider-image active">
+                    <img src="../images/results/customer1_before.jpg" alt="Customer Results 2" class="slider-image">
+                    <img src="../images/results/product_demo.jpg" alt="Product Demo" class="slider-image">
+                    <img src="../images/results/customer2_results.jpg" alt="Customer 2 Results" class="slider-image">
+                    <img src="../images/results/customer7.jpg" alt="Christian H." class="slider-image">
+                    <img src="../images/results/Victor.jpg" alt="Victor K." class="slider-image">
+
+                </div>
+                
+                <div class="slider-nav">
+                    <button class="slider-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="slider-dots" id="sliderDots">
+                        <!-- Dots added dynamically -->
+                    </div>
+                    
+                    <button class="slider-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Profiles - 8 PROFILES -->
+    <section class="profiles-section">
+        <div class="container">
+            <h2 class="section-title">Customer <span class="highlight">Profiles</span></h2>
+            <p class="subtitle" style="text-align: center; margin-bottom: 50px;">Meet our satisfied customers and see their results</p>
+            
+            <div class="profiles-grid">
+                <!-- PROFILE 1 - Existing customer -->
+                <div class="profile-card">
+                    <img src="../images/results/customer1_after.jpg" alt="James M. Results" class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">James M.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span style="margin-left: 8px; color: #666;">5.0/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">8 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Significant</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">Very High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "Titan Gel has completely transformed my confidence. The results speak for themselves. Easy to apply and works wonders!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- PROFILE 2 - Existing customer -->
+                <div class="profile-card">
+                    <img src="../images/results/customer1_before.jpg" alt="David K. Results" class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">David K.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Mombasa, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span style="margin-left: 8px; color: #666;">4.5/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">6 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Noticeable</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "I was skeptical at first, but after 6 weeks I can see real results. The discreet delivery was a plus!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- PROFILE 3 - Product demo -->
+                <div class="profile-card">
+                    <img src="../images/results/David.jpg" alt="Samuel O. Results" class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">Samuel O.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kisumu, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span style="margin-left: 8px; color: #666;">5.0/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">10 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Excellent</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">Very High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "Best decision I ever made. The results are amazing and the product is easy to use. Followed the demo perfectly!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- PROFILE 4 - New customer -->
+                <div class="profile-card">
+                    <img src="../images/results/Michael.jpg" alt="Michael W. Results" class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">Michael W.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nakuru, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span style="margin-left: 8px; color: #666;">5.0/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">12 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Outstanding</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">Very High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "Life-changing results! I recommend Titan Gel to all my friends. The transformation is incredible."
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- PROFILE 5 - Placeholder for future -->
+                <div class="profile-card">
+                    <img src="../images/results/customer6.jpg" alt="Ryan O." class="profile-image">
+                    
+                    <div class="profile-info">
+                        <h3 class="profile-name">Ryan O.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nakuru, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span style="margin-left: 8px; color: #666;">4.5/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">8 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Significant</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "Share your Titan Gel experience here! Send us your results to be featured."
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- PROFILE 6 - Placeholder for future -->
+                <div class="profile-card">
+                    <img src="../images/results/customer7.jpg" alt="Christian H." class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">Christian H.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Eldoret, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span style="margin-left: 8px; color: #666;">5.0/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">9 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Excellent</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">Very High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "Ready for your testimonial? Share your results with us!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- PROFILE 7 - Placeholder for future -->
+                <div class="profile-card">
+                    <img src="../images/results/customer8.jpg" alt="Brian M." class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">Robert M.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Thika, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span style="margin-left: 8px; color: #666;">5.0/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">7 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Noticeable</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "Your experience could be featured here. Send us your results!"
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- PROFILE 8 - Placeholder for future -->
+                <div class="profile-card">
+                    <img src="../images/results/Victor.jpg" alt="Victor K." class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">Victor K.</h3>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kitale, Kenya</span>
+                        </div>
+                        
+                        <div class="profile-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span style="margin-left: 8px; color: #666;">4.5/5</span>
+                        </div>
+                        
+                        <div class="profile-results">
+                            <div class="result-item">
+                                <span class="result-label">Time Using Titan Gel:</span>
+                                <span class="result-value">10 Weeks</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Improvement:</span>
+                                <span class="result-value">Significant</span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">Satisfaction:</span>
+                                <span class="result-value">Very High</span>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-testimonial">
+                            "Join our success stories! Share your Titan Gel results with us."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">Results <span class="highlight">Statistics</span></h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">2,000+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">96%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">4.8/5</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-number">24-48H</div>
+                    <div class="stat-label">Delivery Time</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Submit Results -->
+    <section class="submit-section">
+        <div class="container">
+            <h2 class="section-title">Share Your <span class="highlight">Results</span></h2>
+            
+            <div class="submit-box">
+                <h3>Want to Be Featured Here?</h3>
+                <p>Share your Titan Gel transformation with us and get featured on our results page!</p>
+                
+                <div style="text-align: left; margin: 30px 0;">
+                    <h4>How to Submit:</h4>
+                    <ol style="text-align: left; margin-left: 20px;">
+                        <li>Take clear "after" photos of your results</li>
+                        <li>Send them via WhatsApp to +254 736 938 807</li>
+                        <li>Include your name (or remain anonymous) and location</li>
+                        <li>Tell us about your experience</li>
+                        <li>We'll add you to our results page!</li>
+                    </ol>
+                </div>
+                
+                <a href="https://wa.me/254736938807?text=Hi!%20I%20want%20to%20share%20my%20Titan%20Gel%20results%20to%20be%20featured%20on%20your%20website" 
+                   class="whatsapp-submit" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Submit Your Results on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready for Your Transformation?</h2>
+            <p>Join these satisfied customers and start your Titan Gel journey today</p>
+            <div class="cta-buttons">
+                <a href="how-to-order.html" class="cta-button primary">
+                    <i class="fas fa-shopping-cart"></i> Order Now
+                </a>
+                <a href="contact.html" class="cta-button secondary">
+                    <i class="fas fa-question-circle"></i> Questions? Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <i class="fas fa-flask"></i>
+                <span>Titan<span class="logo-highlight">Gel</span>KE</span>
+            </div>
+            
+            <p class="footer-tagline">Enhancing Confidence Across Kenya • 100% Discreet Service</p>
+            
+            <div class="footer-links">
+                <a href="../index.html">Home</a>
+                <a href="product.html">Product</a>
+                <a href="results.html">Results</a>
+                <a href="how-to-order.html">How to Order</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            
+            <div class="footer-contact">
+                <p><i class="fab fa-whatsapp"></i> +254 736 938 807</p>
+                <p><i class="fas fa-envelope"></i> info@titangelkenya.co.ke</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2024</span> Titan Gel Kenya. All rights reserved.</p>
+                <p>This site is not affiliated with the official Titan Gel brand.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Image Slider Functionality
+            const sliderWrapper = document.getElementById('imageSlider');
+            const sliderDots = document.getElementById('sliderDots');
+            
+            // Get all images in the slider
+            const slides = sliderWrapper.querySelectorAll('.slider-image');
+            let currentSlide = 0;
+            
+            // Create dots based on number of slides
+            slides.forEach((slide, index) => {
+                const dot = document.createElement('span');
+                dot.className = 'slider-dot';
+                dot.setAttribute('data-index', index);
+                if (index === 0) dot.classList.add('active');
+                
+                dot.addEventListener('click', () => {
+                    showSlide(index);
+                });
+                
+                sliderDots.appendChild(dot);
+            });
+            
+            const dots = document.querySelectorAll('.slider-dot');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            
+            function showSlide(index) {
+                // Hide all slides
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                // Show current slide
+                slides[index].classList.add('active');
+                dots[index].classList.add('active');
+                currentSlide = index;
+            }
+            
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % slides.length;
+                showSlide(currentSlide);
+            }
+            
+            function prevSlide() {
+                currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+                showSlide(currentSlide);
+            }
+            
+            // Event listeners
+            prevBtn.addEventListener('click', prevSlide);
+            nextBtn.addEventListener('click', nextSlide);
+            
+            // Auto slide every 5 seconds
+            setInterval(nextSlide, 5000);
+            
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // When customers submit images, they'll replace the placeholder profiles
+            // For now, we have 4 real profiles and 4 placeholders
+            console.log('Results page loaded with 8 profiles (4 real, 4 placeholders)');
+        });
+    </script>
+</body>
+</html>

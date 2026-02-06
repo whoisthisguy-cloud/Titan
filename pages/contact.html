@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Contact Titan Gel Kenya | WhatsApp +254736938807 | Customer Support</title>
+    <meta name="description" content="Contact Titan Gel Kenya for orders, support, and inquiries. WhatsApp: +254736938807. Email: info@titangelkenya.co.ke. Fast customer support.">
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/test-tube.png">
+    
+    <style>
+        .contact-header {
+            padding: 140px 2rem 60px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+        
+        .breadcrumb a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+        
+        .breadcrumb i {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+        
+        .contact-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .contact-methods {
+            padding: 80px 2rem;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 3rem auto 0;
+        }
+        
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: all var(--transition-fast);
+            border: 2px solid transparent;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent);
+        }
+        
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .contact-icon i {
+            font-size: 2.5rem;
+            color: white;
+        }
+        
+        .contact-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .contact-info {
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-number {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 1rem 2rem;
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all var(--transition-fast);
+            width: 100%;
+            justify-content: center;
+        }
+        
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+        }
+        
+        .call-btn {
+            background: var(--gradient-primary);
+            color: white;
+        }
+        
+        .telegram-btn {
+            background: linear-gradient(135deg, #0088cc, #006699);
+            color: white;
+        }
+        
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .business-hours {
+            padding: 80px 2rem;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+        
+        .hours-grid {
+            max-width: 800px;
+            margin: 3rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .hours-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+        }
+        
+        .hours-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .hours-icon i {
+            font-size: 2rem;
+            color: white;
+        }
+        
+        .hours-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        
+        .hours-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .day {
+            font-weight: 500;
+        }
+        
+        .time {
+            color: var(--accent);
+            font-weight: 600;
+        }
+        
+        .faq-section {
+            padding: 80px 2rem;
+        }
+        
+        .faq-grid {
+            max-width: 800px;
+            margin: 3rem auto 0;
+        }
+        
+        .faq-item {
+            margin-bottom: 1rem;
+            background: white;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .faq-question {
+            width: 100%;
+            padding: 1.5rem;
+            text-align: left;
+            background: none;
+            border: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+        
+        .faq-question:hover {
+            background: #f8f9ff;
+        }
+        
+        .faq-question i {
+            transition: transform var(--transition-fast);
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all var(--transition-normal);
+        }
+        
+        .faq-answer.show {
+            padding: 0 1.5rem 1.5rem;
+            max-height: 500px;
+        }
+        
+        .faq-answer p {
+            margin: 0;
+        }
+        
+        .contact-form-section {
+            padding: 80px 2rem;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+        
+        .contact-form-container {
+            max-width: 600px;
+            margin: 3rem auto 0;
+            background: white;
+            padding: 3rem;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .form-title {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--primary);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0ff;
+            border-radius: var(--radius-md);
+            font-size: 1rem;
+            transition: all var(--transition-fast);
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--accent);
+            outline: none;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            background: var(--gradient-accent);
+            color: white;
+            border: none;
+            padding: 1.5rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: all var(--transition-fast);
+            margin-top: 1rem;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .response-time {
+            text-align: center;
+            margin-top: 1.5rem;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-form-container {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/254736938807?text=Hi!%20I%20have%20a%20question" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Contact Us</span>
+    </a>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-flask"></i>
+                <span>Titan<span class="logo-highlight">Gel</span>KE</span>
+            </a>
+            <div class="nav-menu">
+                <a href="../index.html">Home</a>
+                <a href="product.html">Product</a>
+                <a href="results.html">Results</a>
+                <a href="how-to-order.html">How to Order</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <section class="contact-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                <span>Contact Us</span>
+            </div>
+            
+            <h1>Contact <span class="highlight">Titan Gel Kenya</span></h1>
+            <p class="subtitle">Get in touch with us for orders, support, and inquiries</p>
+        </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <h2 class="section-title">Contact <span class="highlight">Methods</span></h2>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <div class="contact-info">
+                        <p><strong>Preferred Method</strong></p>
+                        <p>Fastest response time for orders and inquiries</p>
+                    </div>
+                    <div class="contact-number">+254 736 938 807</div>
+                    <a href="https://wa.me/254736938807" class="contact-btn whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone Call</h3>
+                    <div class="contact-info">
+                        <p><strong>Direct Call</strong></p>
+                        <p>Speak directly with our customer service team</p>
+                    </div>
+                    <div class="contact-number">+254 736 938 807</div>
+                    <a href="tel:+254736938807" class="contact-btn call-btn">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <h3>Telegram</h3>
+                    <div class="contact-info">
+                        <p><strong>Payment Confirmation</strong></p>
+                        <p>Send M-Pesa transaction codes for order confirmation</p>
+                    </div>
+                    <div class="contact-number">@+254736938807</div>
+                    <a href="https://t.me/+254736938807" class="contact-btn telegram-btn" target="_blank">
+                        <i class="fab fa-telegram"></i> Message on Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Hours -->
+    <section class="business-hours">
+        <div class="container">
+            <h2 class="section-title">Business <span class="highlight">Hours</span></h2>
+            
+            <div class="hours-grid">
+                <div class="hours-card">
+                    <div class="hours-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Customer Support</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Monday - Friday</span>
+                            <span class="time">8:00 AM - 8:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Saturday</span>
+                            <span class="time">9:00 AM - 6:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Sunday</span>
+                            <span class="time">10:00 AM - 4:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="hours-card">
+                    <div class="hours-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Delivery Hours</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Nairobi Orders</span>
+                            <span class="time">24-48 Hours</span>
+                        </li>
+                        <li>
+                            <span class="day">Same Day Delivery</span>
+                            <span class="time">Orders before 2 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Next Day Delivery</span>
+                            <span class="time">Orders after 2 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What's the best way to contact you?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>WhatsApp is the fastest way to reach us for orders and inquiries. For payment confirmation, use Telegram to send transaction codes.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How quickly do you respond?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We respond to WhatsApp messages within 5-15 minutes during business hours. Telegram messages for payment confirmation are responded to within 5 minutes.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I call outside business hours?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, you can call anytime. If we're unavailable, leave a message or send a WhatsApp, and we'll get back to you as soon as possible.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you have a physical office?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We operate primarily online for privacy and convenience. All communication and orders are handled digitally for faster service and discreet delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <h2 class="section-title">Send Us a <span class="highlight">Message</span></h2>
+            
+            <div class="contact-form-container">
+                <h3 class="form-title">Contact Form</h3>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="contactName">Your Name *</label>
+                        <input type="text" id="contactName" placeholder="John Kamau" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactPhone">Phone Number *</label>
+                        <input type="tel" id="contactPhone" placeholder="07XX XXX XXX" pattern="[0-9]{10}" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactEmail">Email (Optional)</label>
+                        <input type="email" id="contactEmail" placeholder="john@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" required>
+                            <option value="">Select Subject</option>
+                            <option value="order">Order Inquiry</option>
+                            <option value="product">Product Question</option>
+                            <option value="delivery">Delivery Inquiry</option>
+                            <option value="payment">Payment Issue</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" rows="4" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> SEND MESSAGE
+                    </button>
+                    
+                    <div class="response-time">
+                        <i class="fas fa-clock"></i> We typically respond within 15 minutes
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Order Titan Gel?</h2>
+            <p>Contact us now and start your transformation journey</p>
+            <div class="cta-buttons">
+                <a href="how-to-order.html" class="cta-button primary">
+                    <i class="fas fa-shopping-cart"></i> Order Now
+                </a>
+                <a href="https://wa.me/254736938807" class="cta-button secondary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Quick Question? WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <i class="fas fa-flask"></i>
+                <span>Titan<span class="logo-highlight">Gel</span>KE</span>
+            </div>
+            
+            <p class="footer-tagline">Enhancing Confidence Across Kenya • 100% Discreet Service</p>
+            
+            <div class="footer-links">
+                <a href="../index.html">Home</a>
+                <a href="product.html">Product</a>
+                <a href="results.html">Results</a>
+                <a href="how-to-order.html">How to Order</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            
+            <div class="footer-contact">
+                <p><i class="fab fa-whatsapp"></i> +254 736 938 807</p>
+                <p><i class="fas fa-envelope"></i> info@titangelkenya.co.ke</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2024</span> Titan Gel Kenya. All rights reserved.</p>
+                <p>This site is not affiliated with the official Titan Gel brand.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // FAQ Accordion
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    if (answer.classList.contains('show')) {
+                        answer.classList.remove('show');
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        // Close all other answers
+                        document.querySelectorAll('.faq-answer').forEach(a => {
+                            a.classList.remove('show');
+                        });
+                        document.querySelectorAll('.faq-question i').forEach(i => {
+                            i.style.transform = 'rotate(0deg)';
+                        });
+                        
+                        answer.classList.add('show');
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+            
+            // Contact form submission
+            const form = document.getElementById('contactForm');
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = {
+                    name: document.getElementById('contactName').value,
+                    phone: document.getElementById('contactPhone').value,
+                    email: document.getElementById('contactEmail').value || 'Not provided',
+                    subject: document.getElementById('subject').value,
+                    message: document.getElementById('message').value
+                };
+                
+                // Validate phone number
+                if (!/^0[17]\d{8}$/.test(formData.phone)) {
+                    alert('Please enter a valid Kenyan phone number starting with 07 or 01');
+                    return;
+                }
+                
+                // Create WhatsApp message
+                const whatsappMessage = `*CONTACT FORM SUBMISSION*%0A%0A` +
+                                      `Name: ${formData.name}%0A` +
+                                      `Phone: ${formData.phone}%0A` +
+                                      `Email: ${formData.email}%0A` +
+                                      `Subject: ${formData.subject}%0A` +
+                                      `Message: ${formData.message}`;
+                
+                window.open(`https://wa.me/254736938807?text=${whatsappMessage}`, '_blank');
+                
+                // Reset form
+                form.reset();
+                
+                alert('Message sent successfully! We\'ll contact you shortly.');
+            });
+            
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
